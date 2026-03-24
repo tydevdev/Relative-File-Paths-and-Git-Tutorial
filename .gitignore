@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Common generated outputs
+*.log
+
+# Large binary/data artifacts that usually should not go in GitHub
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.parquet
+*.zip
+*.tar
+*.gz

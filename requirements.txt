@@ -1,0 +1,2 @@
+# This example notebook only uses Python's standard library.
+# Keep this file so your team has one obvious place to list real packages later.
